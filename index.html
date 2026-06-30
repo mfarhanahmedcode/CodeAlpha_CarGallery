@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX -- Premuim Car Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <a href="#" class="nav-logo">APEX<span class="accent">.</span></a>
+        <nav class="nav-links" id="navLinks">
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <!-- Hamburger for mobile -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Hero  -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-text" aria-hidden="true">DRIVE</div>
+        <div class="hero-content reveal">
+            <p class="hero-eyebrow">Curated Automotive Excellence</p>
+            <h1 class="hero-title">Every Machine<br />Has a Soul</h1>
+            <p class="hero-sub">
+                A handpicked collection of the world's most extraordinary automobiles —<br />
+                from track-bred beasts to silent electric titans.
+            </p>
+            <a href="#gallery" class="btn-primary">Explore Gallery</a>
+        </div>
+        <div class="hero-scroll-indicator" aria-hidden="true">
+            <span class="scroll-line"></span>
+            <span class="scroll-label">SCROLL</span>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section" id="gallery">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">The Collection</p>
+      <h2 class="section-title">Handpicked Icons</h2>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filters reveal" id="filters" role="group" aria-label="Filter by category">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="sports">Sports</button>
+      <button class="filter-btn" data-filter="suv">SUV</button>
+      <button class="filter-btn" data-filter="luxury">Luxury</button>
+      <button class="filter-btn" data-filter="electric">Electric</button>
+    </div>
+
+    <!-- Image Grid -->
+    <div class="gallery-grid" id="galleryGrid">
+
+      <!-- SPORTS -->
+      <article class="gallery-card reveal" data-category="sports" data-index="0">
+          <div class="card-img-wrap">
+          <img 
+                src="assets/ferrari-SF90.webp"
+               alt="Ferrari SF90 Stradale — red supercar on a track"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">Sports</span>
+          <h3 class="card-name">Ferrari SF90 Stradale</h3>
+          <p class="card-spec">1,000 hp · 2.5 s 0–60</p>
+        </div>
+      </article>
+
+      <article class="gallery-card reveal" data-category="sports" data-index="1">
+        <div class="card-img-wrap">
+          <img src="assets/lamborghini-huracán.webp"
+               alt="Lamborghini Huracán — yellow supercar side view"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">Sports</span>
+          <h3 class="card-name">Lamborghini Huracán</h3>
+          <p class="card-spec">640 hp · 2.9 s 0–60</p>
+        </div>
+      </article>
+
+      <article class="gallery-card reveal" data-category="sports" data-index="2">
+        <div class="card-img-wrap">
+          <img src="assets/porsche-911-GT3.webp"
+               alt="Porsche 911 GT3 — white sports car on road"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">Sports</span>
+          <h3 class="card-name">Porsche 911 GT3</h3>
+          <p class="card-spec">502 hp · 3.2 s 0–60</p>
+        </div>
+      </article>
+
+      <!-- SUV -->
+      <article class="gallery-card reveal" data-category="suv" data-index="3">
+        <div class="card-img-wrap">
+          <img src="assets/range-rover.webp"
+               alt="Range Rover Sport — luxury SUV in the mountains"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">SUV</span>
+          <h3 class="card-name">Range Rover Sport</h3>
+          <p class="card-spec">395 hp · All-Terrain</p>
+        </div>
+      </article>
+
+      <article class="gallery-card reveal" data-category="suv" data-index="4">
+        <div class="card-img-wrap">
+          <img src="assets/lamborghini-urus.webp"
+               alt="Lamborghini Urus — grey performance SUV"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">SUV</span>
+          <h3 class="card-name">Lamborghini Urus</h3>
+          <p class="card-spec">657 hp · 3.6 s 0–60</p>
+        </div>
+      </article>
+
+      <article class="gallery-card reveal" data-category="suv" data-index="5">
+        <div class="card-img-wrap">
+          <img src="assets/porsche-cayenne-turbo.webp"
+               alt="Porsche Cayenne Turbo — dark SUV on open road"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">SUV</span>
+          <h3 class="card-name">Porsche Cayenne Turbo</h3>
+          <p class="card-spec">541 hp · 3.7 s 0–60</p>
+        </div>
+      </article>
+
+      <!-- LUXURY -->
+      <article class="gallery-card reveal" data-category="luxury" data-index="6">
+        <div class="card-img-wrap">
+          <img src="assets/rolls-royce-ghost.webp"
+               alt="Rolls-Royce Ghost — silver luxury sedan"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">Luxury</span>
+          <h3 class="card-name">Rolls-Royce Ghost</h3>
+          <p class="card-spec">563 hp · Bespoke Cabin</p>
+        </div>
+      </article>
+
+      <article class="gallery-card reveal" data-category="luxury" data-index="7">
+        <div class="card-img-wrap">
+          <img src="assets/bentley-continental-GT.webp"
+               alt="Bentley Continental GT — dark luxury coupe"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">Luxury</span>
+          <h3 class="card-name">Bentley Continental GT</h3>
+          <p class="card-spec">626 hp · W12 Engine</p>
+        </div>
+      </article>
+
+      <article class="gallery-card reveal" data-category="luxury" data-index="8">
+        <div class="card-img-wrap">
+          <img src="assets/mercedes-S-class.webp"
+               alt="Mercedes-Benz S-Class — white luxury sedan"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">Luxury</span>
+          <h3 class="card-name">Mercedes S-Class</h3>
+          <p class="card-spec">496 hp · MBUX Cabin</p>
+        </div>
+      </article>
+
+      <!-- ELECTRIC -->
+      <article class="gallery-card reveal" data-category="electric" data-index="9">
+        <div class="card-img-wrap">
+          <img src="assets/tesla-model-S-plaid.webp"
+               alt="Tesla Model S Plaid — electric car in motion"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">Electric</span>
+          <h3 class="card-name">Tesla Model S Plaid</h3>
+          <p class="card-spec">1,020 hp · 1.99 s 0–60</p>
+        </div>
+      </article>
+
+      <article class="gallery-card reveal" data-category="electric" data-index="10">
+        <div class="card-img-wrap">
+          <img src="assets/porsche-taycan-turbo-S.webp"
+               alt="Porsche Taycan Turbo S — white electric sports car"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">Electric</span>
+          <h3 class="card-name">Porsche Taycan Turbo S</h3>
+          <p class="card-spec">750 hp · 2.6 s 0–60</p>
+        </div>
+      </article>
+
+      <article class="gallery-card reveal" data-category="electric" data-index="11">
+        <div class="card-img-wrap">
+          <img src="assets/rimac-nevera.webp"
+               alt="Rimac Nevera — electric hypercar"
+               loading="lazy" decoding="async" />
+          <div class="card-overlay">
+            <span class="card-zoom-icon" aria-hidden="true">⊕</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">Electric</span>
+          <h3 class="card-name">Rimac Nevera</h3>
+          <p class="card-spec">1,914 hp · 1.85 s 0–60</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- About -->
+   <section class="about-strip" id="about">
+    <div class="about-inner reveal">
+      <p class="section-eyebrow">About APEX</p>
+      <h2 class="section-title">Passion Meets Precision</h2>
+      <p class="about-text">
+        APEX is a visual archive dedicated to automobiles that move people — not just from A to B, 
+        but emotionally. We celebrate the craft behind every curve, the engineering behind every number, 
+        and the culture built around machines that became legends.
+      </p>
+      <div class="stats-row">
+        <div class="stat"><span class="stat-num">120+</span><span class="stat-label">Cars Catalogued</span></div>
+        <div class="stat"><span class="stat-num">12</span><span class="stat-label">Categories</span></div>
+        <div class="stat"><span class="stat-num">40+</span><span class="stat-label">Manufacturers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+   <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo">APEX<span class="accent">.</span></span>
+        <p>Curated automotive excellence.<br />Built for enthusiasts, by enthusiasts.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#">Submit a Car</a>
+      </div>
+      <div class="footer-links">
+        <h4>Connect</h4>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">Newsletter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 APEX Gallery. Crafted with passion for the road.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+
+    <button class="modal-nav modal-prev" id="modalPrev" aria-label="Previous image">&#8592;</button>
+    <button class="modal-nav modal-next" id="modalNext" aria-label="Next image">&#8594;</button>
+
+    <div class="modal-content">
+      <img class="modal-img" id="modalImg" src="" alt="" />
+      <div class="modal-caption">
+        <div class="modal-caption-text">
+          <span class="modal-tag" id="modalTag"></span>
+          <h3 class="modal-name" id="modalName"></h3>
+          <p class="modal-spec" id="modalSpec"></p>
+        </div>
+        <span class="modal-counter" id="modalCounter"></span>
+      </div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
